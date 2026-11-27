@@ -1,5 +1,7 @@
 # AI Question Answering Service
 
+[![Architecture Check]([https://github.com/ElenduJustice](https://github.com/your)/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)]([https://github.com/ElenduJustice](https://github.com/your)/ai-architecture-nextwork/actions/workflows/architecture.yml)
+
 ## Architecture
 
 ```mermaid
