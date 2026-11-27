@@ -40,8 +40,8 @@ C4Container
 
     UpdateRelStyle(model_provider, genai, $offsetX="10")
 
+
+
 ```
 
-
-
-![Architecture Check]([https://github.com/ElenduJustice](https://github.com/your)/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)
+[![Architecture Check]([https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml))
