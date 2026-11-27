@@ -1,5 +1,7 @@
 # AI Question Answering Service
 
+[![Architecture Check]([https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg?branch=main)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg?branch=main)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml))
+
 ## Architecture
 
 ```mermaid
@@ -43,5 +45,3 @@ C4Container
 
 
 ```
-
-[![Architecture Check]([https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/ElenduJustice/ai-architecture-nextwork/actions/workflows/architecture.yml))
